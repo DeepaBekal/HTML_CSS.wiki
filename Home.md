@@ -2,10 +2,13 @@
 
 ### MOOC sources :  
 
-1. Envatotuts+ : 30 days to learn HTML & CSS https://webdesign.tutsplus.com/courses/30-days-to-learn-html-css  
+1. Envatotuts+ : 30 days to learn HTML & CSS  
+https://webdesign.tutsplus.com/courses/30-days-to-learn-html-css  
 
-2. LearnLayout : Learn CSS layout http://learnlayout.com/  
+2. LearnLayout : Learn CSS layout  
+http://learnlayout.com/  
 
-3. Freecodecamp : https://www.freecodecamp.com/deepabekal  
+3. Freecodecamp :  
+https://www.freecodecamp.com/deepabekal  
 
 
