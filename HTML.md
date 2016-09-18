@@ -63,9 +63,14 @@ H2 - usually used for sub-heading
 ```
 More heading tags are H3, H4, H5, H6.  
 
-* __Paragraph tag: p , normal sized paragraph text:  
+* __Paragraph tag: p , normal sized paragraph text:__    
 ```javascript
 <p>enter content</p>
+```
+
+* __To comment:__  
+```javascript
+<!-- enter comment-->
 ```
 
 * __Italics:__  
