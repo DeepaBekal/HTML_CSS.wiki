@@ -1,23 +1,23 @@
 >__Hyper Text Markup Language, is a markup language to describe web pages.__  
 
 * This gives info of version of html to the browser.  
-```javascript
+```HTML
 <!DOCTYPE html>  
 ```
 *Use shortcut html:5 followed by tab, the html tags of head, body is auto typed in the Sublime Text Editor.Sava a html file with .html extension*  
 
 * __Opening tag:__  
-```javascript
+```HTML
 <tag>
 ```  
 
 * __Closing tag:__  
-```javascript
+```HTML
 </tag>
 ```   
 
 * __Basic contents of html file: tags html, head, body:__
-```javascript
+```HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,19 +31,19 @@
 ```
 
 * __specifies language code__  
-```javascript
+```HTML
 <html lang="en">
 ```  
 
 * __specifies the character encoding for HTML5 document.__  
 UTF-8 is character encoding for Unicode. 
-```javascript
+```HTML
 <meta charset="UTF-8">    //new way of defining charset attribute in HTML5
 ```
  
 
 * __specifies the character encoding for HTML4 document.__  
-```javascript
+```HTML
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 ```
 
@@ -58,47 +58,49 @@ Name entered in title tag is displayed in the tab area in the browser for each w
 * __Heading tag : h1, h2, h3, h4, h5, h6__  
 H1 - usually used for heading  
 H2 - usually used for sub-heading  
-```javascript
+```HTML
 <h1>enter content</h1>
 ```
 More heading tags are H3, H4, H5, H6.  
 
 * __Paragraph tag: p , normal sized paragraph text:__    
-```javascript
+```HTML
 <p>enter content</p>
 ```
 
 * __To comment:__  
-```javascript
+```HTML
 <!-- enter comment-->
 ```
 
+
+
 * __Italics:__  
-```javascript
+```HTML
 <em>data</em>
 ```
 
 
 * __Bold:__  
-```javascript
+```HTML
 <strong>data</strong>
 ```  
 
 
 * __Line break/new line:__  
-```javascript
+```HTML
 </br>  //at the end of line
 ```
   
 * __unordered list:list with bullets__
-```javascript
+```HTML
   <ul>
     <li></li>
   </ul>
 ```
 
 * __ordered list:numbered list, no bullets__  
-```javascript
+```HTML
 <ol>
 <li>enter content</li>
 <li>enter content</li>
