@@ -60,12 +60,14 @@ Default fonts available are : Serif, Sans-serif, Monospace.
 
 ----
 Google fonts can be used and a link should be created in the head section of html :
-```<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">  
+```css
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">  
+```
 ----
 
 * __To set a default font in absence of the specified font__  
 
-CSS
+HTML
 ```css
 <style>
 	p{
