@@ -44,7 +44,7 @@ HTML
 	  font-size: 16px;	<!-- very important to mention "px"-->
 	}
 </style>
-
+```
 
 * __To set a font type in CSS : font-family__  
 
